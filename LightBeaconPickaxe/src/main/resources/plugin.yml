@@ -1,0 +1,10 @@
+name: LightBeaconPickaxe
+version: '${project.version}'
+main: siozy.start.lightbeaconpickaxe.LightBeaconPickaxe
+api-version: '1.16'
+commands:
+  lightbeaconpickaxe:
+    aliases:
+      - lbpickaxe
+      - lightbeaconp
+      - lightbpickaxe

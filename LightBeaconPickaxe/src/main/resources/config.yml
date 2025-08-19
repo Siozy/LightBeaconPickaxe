@@ -1,0 +1,14 @@
+item:
+  material: ""
+  displayName: ""
+  lore: ""
+  glowing: true
+messages:
+  noArgs: ""
+  reloaded: ""
+  successGive: "[target] [amount] [display]"
+  onGet: "[amount] [display]"
+  onBreakBeaconWithout: ""
+  onBreakBeaconWith: ""
+  playerNotFound: "[target]"
+  cannotPlaceBeacon: ""
